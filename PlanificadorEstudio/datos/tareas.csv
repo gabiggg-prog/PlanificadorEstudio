@@ -1,0 +1,10 @@
+asignatura;tarea;tipo;fecha_entrega;horas;completada
+Programación;Práctica herencia y polimorfismo;Práctica;2026-12-12;4;no
+Bases de Datos;Examen SQL (JOINs y subconsultas);Examen;2026-12-16;6;no
+Acceso a Datos;Proyecto JDBC biblioteca;Proyecto;2026-12-19;5;no
+Desarrollo de Interfaces;Maqueta de la app en Figma;Práctica;2026-12-14;3;no
+PMDM;App Android con Kotlin (RecyclerView);Práctica;2026-12-18;4;no
+Inglés;Presentación oral;Examen;2026-12-17;2;no
+Sistemas de Gestión Empresarial;Cuestionario Odoo;Tarea;2026-12-11;1.5;no
+Programación;Ejercicios de excepciones;Tarea;2026-12-05;2;si
+Bases de Datos;Script creación de tablas;Tarea;2026-12-08;2;no
